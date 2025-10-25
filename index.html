@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bolivia IA + Convenio de Budapest</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cyan: #00f3ff;
+      --purple: #9d00ff;
+      --dark: #0a0a0a;
+      --glass: rgba(255, 255, 255, 0.05);
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: var(--dark);
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3 {
+      font-family: 'Orbitron', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+      transition: .3s;
+    }
+    a:hover {
+      text-shadow: 0 0 8px var(--cyan);
+    }
+    /* NAVEGACIÓN */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--cyan);
+      z-index: 1000;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+    .logo {
+      font-family: 'Orbitron';
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--cyan);
+    }
+    /* HERO */
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 2rem;
+      background: radial-gradient(circle at center, #111 0%, var(--dark) 100%);
+      position: relative;
+    }
+    header h1 {
+      font-size: clamp(2rem, 5vw, 4rem);
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, var(--cyan), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 3s infinite alternate;
+    }
+    @keyframes glow {
+      from { filter: drop-shadow(0 0 5px var(--cyan)); }
+      to { filter: drop-shadow(0 0 20px var(--purple)); }
+    }
+    .btn {
+      margin-top: 2rem;
+      padding: .8rem 2rem;
+      border: 2px solid var(--cyan);
+      border-radius: 30px;
+      font-family: 'Orbitron';
+      transition: .4s;
+    }
+    .btn:hover {
+      background: var(--cyan);
+      color: var(--dark);
+      box-shadow: 0 0 25px var(--cyan);
+    }
+    /* SECCIONES */
+    section {
+      padding: 5rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .grid {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background: var(--glass);
+      border: 1px solid rgba(0, 243, 255, 0.2);
+      border-radius: 12px;
+      padding: 2rem;
+      backdrop-filter: blur(8px);
+      transition: transform .3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: var(--cyan);
+    }
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: .8rem;
+      color: #aaa;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    /* ANIMACIONES */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all .6s;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+<base target="_blank">
+</head>
+<body>
+  <!-- NAVEGACIÓN -->
+  <nav>
+    <div class="logo">Budapest<span style="color:var(--purple);">IA</span></div>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#riesgos">Riesgos</a></li>
+      <li><a href="#prevencion">Prevención</a></li>
+      <li><a href="#respuesta">Respuesta</a></li>
+      <li><a href="#beneficios">Beneficios</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio">
+    <h1>Convenio de Budapest × IA</h1>
+    <p>Explora cómo la adhesión de Bolivia redefine la seguridad cibernética de la inteligencia artificial.</p>
+    <a href="#riesgos" class="btn">Ver análisis</a>
+  </header>
+
+  <!-- RIESGOS -->
+  <section id="riesgos">
+    <h2>Riesgos en Sistemas de IA</h2>
+    <div class="grid">
+      <div class="card fade-up">
+        <h3>Data Poisoning</h3>
+        <p>Manipulación del set de entrenamiento para sesgar decisiones críticas (salud, crédito, transporte).</p>
+      </div>
+      <div class="card fade-up">
+        <h3>Model Inversion</h3>
+        <p>Recuperación de datos sensibles a partir de los outputs del modelo, violando la privacidad.</p>
+      </div>
+      <div class="card fade-up">
+        <h3>Adversarial Evasion</h3>
+        <p>Entradas diseñadas para engañar al algoritmo y provocar fallos en sistemas de visión o control.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVENCIÓN -->
+  <section id="prevencion">
+    <h2>Estrategias de Prevención</h2>
+    <ul style="list-style: none; line-height: 2;">
+      <li>✅ Tipificar penalmente los ataques dirigidos a modelos (Art. 5 Budapest).</li>
+      <li>✅ Auditoría “secure-by-design” en adquisiciones públicas de IA.</li>
+      <li>✅ Huella digital de datasets (hash) para detectar alteraciones.</li>
+      <li>✅ Red TEAM especializado en ML adversativo.</li>
+    </ul>
+  </section>
+
+  <!-- RESPUESTA -->
+  <section id="respuesta">
+    <h2>Respuesta a Incidentes</h2>
+    <ol style="line-height: 2;">
+      <li><strong>Triaje:</strong> clasificar el impacto (seguridad, privacidad, seguridad nacional).</li>
+      <li><strong>Contención:</strong> rollback a modelo limpio y aislamiento de APIs.</li>
+      <li><strong>Evidencia:</strong> cadena de custodia de logs, pesos y metadatos (Art. 19).</li>
+      <li><strong>Notificación:</strong> punto 24/7 dentro de las 72 h (Art. 24 Budapest).</li>
+      <li><strong>Recuperación:</strong> re-entrenamiento con datos validados y parches adversariales.</li>
+    </ol>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios">
+    <h2>Beneficios para Bolivia</h2>
+    <div class="grid">
+      <div class="card fade-up">
+        <h3>Seguridad Jurídica</h3>
+        <p>Alineación con estándares internacionales → atracción de inversiones cloud & IA.</p>
+      </div>
+      <div class="card fade-up">
+        <h3>Cooperación 24/7</h3>
+        <p>Acceso expedido a evidencia alojada en la nube extranjera (Art. 25).</p>
+      </div>
+      <div class="card fade-up">
+        <h3>Capacitación Financiada</h3>
+        <p>Programas Cyber-Help del Consejo de Europa y fondos EU-LATAM.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Hecho con 💙 para Bolivia | 2025 | Todos los datos son de fuente abierta.
+  </footer>
+
+  <!-- SCRIPT para animaciones al hacer scroll -->
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
